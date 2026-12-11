@@ -1,0 +1,24 @@
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Dependencies are installed with `forge install`, not committed
+lib/
+
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# Coverage and gas reports
+lcov.info
+coverage/
+gas-report.txt
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
